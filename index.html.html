@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Hun Premium - Accounts & Premium Services</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #00E5FF;
+            --accent: #D4AF37;
+            --bg-dark: #070B14;
+            --bg-card: #101828;
+            --text-light: #F8FAFC;
+            --text-muted: #94A3B8;
+            --success: #10B981;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            background: rgba(7, 11, 20, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0.9rem 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: var(--text-light);
+            font-weight: 800;
+            font-size: 1.25rem;
+        }
+
+        .logo img {
+            width: 44px;
+            height: 44px;
+            border-radius: 10px;
+            object-fit: cover;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .contact-btn {
+            background: linear-gradient(135deg, var(--primary), #00A8FF);
+            color: #070B14;
+            padding: 0.6rem 1.2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.9rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .hero {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3.5rem 1.5rem 2.5rem;
+            text-align: center;
+        }
+
+        .hero-logo {
+            width: 120px;
+            height: 120px;
+            border-radius: 20px;
+            object-fit: cover;
+            border: 1px solid rgba(0, 229, 255, 0.25);
+            margin-bottom: 1.25rem;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 0.75rem;
+        }
+
+        .hero p {
+            color: var(--text-muted);
+            max-width: 620px;
+            margin: 0 auto 2rem;
+        }
+
+        .store-section {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1.5rem 1.5rem 4rem;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 2.25rem;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.75rem;
+        }
+
+        .product-card {
+            background: var(--bg-card);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 18px;
+            padding: 1.75rem;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-icon {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .product-title {
+            font-size: 1.35rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .product-desc {
+            color: var(--text-muted);
+            font-size: 0.92rem;
+            margin-bottom: 1.2rem;
+            flex-grow: 1;
+        }
+
+        .features-list {
+            list-style: none;
+            margin-bottom: 1.4rem;
+        }
+
+        .features-list li {
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .features-list li i {
+            color: var(--success);
+        }
+
+        .price-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            padding-top: 1rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .price-value {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: var(--accent);
+        }
+
+        .buy-btn {
+            background: linear-gradient(135deg, var(--primary), #00B8D4);
+            color: #070B14;
+            text-decoration: none;
+            padding: 0.85rem;
+            border-radius: 12px;
+            font-weight: 700;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+        }
+
+        footer {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2.5rem 1.5rem 3.5rem;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .footer-contact-box {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: rgba(0, 229, 255, 0.12);
+            border: 1px solid rgba(0, 229, 255, 0.3);
+            padding: 10px 22px;
+            border-radius: 50px;
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 700;
+            margin: 1rem 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <img class="site-logo" src="logo.jpg" alt="Digital Hun Premium Logo">
+                <span>Digital Hun Premium</span>
+            </a>
+            <a href="https://t.me/Danzel_Egon" target="_blank" class="contact-btn">
+                <i class="fab fa-telegram"></i> @Danzel_Egon
+            </a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <img class="hero-logo site-logo" src="logo.jpg" alt="Digital Hun Premium Logo">
+        <h1>Digital Hun Premium</h1>
+        <p>Telegram New Account, Telegram Premium Plan များနှင့် TikTok Account များကို တိုက်ရိုက်ဆက်သွယ် မှာယူနိုင်ပါသည်။</p>
+    </section>
+
+    <section class="store-section" id="shop">
+        <div class="section-title">
+            <h2>ရရှိနိုင်သော ဝန်ဆောင်မှုများ</h2>
+        </div>
+
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-icon"><i class="fab fa-telegram"></i></div>
+                <h3 class="product-title">Telegram New Acc</h3>
+                <p class="product-desc">အကောင့်သစ်များ၊ Session / TData / 2FA အချက်အလက်များ ပါဝင်နိုင်သော အမျိုးအစားများ။</p>
+                <ul class="features-list">
+                    <li><i class="fas fa-check"></i> Fresh Accounts</li>
+                    <li><i class="fas fa-check"></i> Bulk / Single မှာယူနိုင်</li>
+                    <li><i class="fas fa-check"></i> Replacement policy စုံစမ်းရန်</li>
+                </ul>
+                <div class="price-row">
+                    <span>ဈေးနှုန်း</span>
+                    <span class="price-value">စုံစမ်းရန်</span>
+                </div>
+                <a href="https://t.me/Danzel_Egon?text=Telegram%20New%20Acc%20%E1%80%85%E1%80%B6%E1%80%AF%E1%80%85%E1%80%99%E1%80%BA%E1%80%81%E1%80%BA%E1%80%84%E1%80%BA%E1%80%95%E1%80%AB%E1%80%90%E1%80%9A%E1%80%BA%E1%80%81%E1%80%84%E1%80%BA%E1%80%97%E1%80%BB%E1%80%AC" target="_blank" class="buy-btn">
+                    <i class="fab fa-telegram"></i> မှာယူရန်
+                </a>
+            </div>
+
+            <div class="product-card">
+                <div class="product-icon"><i class="fas fa-gem" style="color: var(--accent);"></i></div>
+                <h3 class="product-title">Telegram Premium</h3>
+                <p class="product-desc">3 Months / 6 Months / 1 Year Plan များအတွက် တိုက်ရိုက်စုံစမ်း မှာယူနိုင်ပါသည်။</p>
+                <ul class="features-list">
+                    <li><i class="fas fa-check"></i> Gift / Activation options</li>
+                    <li><i class="fas fa-check"></i> Fast processing</li>
+                    <li><i class="fas fa-check"></i> Warranty rules ကြိုမေးရန်</li>
+                </ul>
+                <div class="price-row">
+                    <span>ဈေးနှုန်း</span>
+                    <span class="price-value">စုံစမ်းရန်</span>
+                </div>
+                <a href="
